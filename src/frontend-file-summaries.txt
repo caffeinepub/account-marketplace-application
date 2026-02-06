@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for home, browse, seller dashboard, transaction history, and account detail pages with a shared layout.",
+  "frontend/src/pages/HomePage.tsx": "Home page component composing Hero, CategoryGrid, FeaturedListings, and TrustSection without layout wrapper.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with router-based navigation, supporting Home, Browse Accounts, Seller Dashboard, Transaction History, and Support links with mobile menu.",
+  "frontend/src/components/HeroSection.tsx": "Hero banner with functional search bar that updates global search state and navigates to browse page on search, supporting both button click and Enter key submission.",
+  "frontend/src/components/CategoryGrid.tsx": "Game category grid with clickable cards that set the selected game filter and navigate to browse page, enabling category-based filtering of account listings.",
+  "frontend/src/components/FeaturedListings.tsx": "Featured listings section with dynamic filtering, displaying up to 6 accounts with View Details and Buy Now buttons that trigger the purchase modal.",
+  "frontend/src/components/TrustSection.tsx": "Three-column trust section showing How It Works, Testimonials, and 24/7 Support information (updated to Tailwind v3 shrink-0 utility).",
+  "frontend/src/components/Footer.tsx": "Footer with brand info, quick links, legal links, social media icons, and attribution.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for dark gaming theme with electric purple and orange accents.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom gaming theme colors (accent-primary, accent-secondary, hero gradients).",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file ready for future React Query hooks when backend integration is needed.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that provides consistent Header and Footer across all pages with Outlet for route content.",
+  "frontend/src/pages/SearchResultsPage.tsx": "Search results page with live search, filters, and account listings grid featuring View and Buy Now buttons that trigger the purchase modal.",
+  "frontend/src/pages/SellerDashboardPage.tsx": "Seller dashboard page with account listing creation form including game selection, price input, description textarea, and helpful tips sidebar.",
+  "frontend/src/pages/AccountDetailPage.tsx": "Account detail page that dynamically renders account information from mock data including image gallery, dynamic specifications table, premium assets highlight section, login type and delivery time details, seller information, and call-to-action buttons with purchase modal integration.",
+  "frontend/src/lib/mockData.ts": "Centralized mock data with extended Transaction interface including optional loginEmail and password fields; contains 12 account listings and 8 sample transactions with mock credentials for completed transactions.",
+  "frontend/src/lib/searchStore.ts": "Zustand store managing global search state (searchQuery and selectedGame) with actions to update filters and clear them, enabling synchronized search functionality across all pages.",
+  "frontend/src/components/PurchaseModal.tsx": "Simplified, reliable purchase modal component that displays account title and price with three payment method icons (Bank Transfer, E-Wallet, QRIS), includes smooth animations, prevents background scrolling, and closes on overlay click or Escape key.",
+  "frontend/src/pages/TransactionHistoryPage.tsx": "Transaction history page with clickable completed transaction cards that trigger the receipt modal to display order details and account credentials.",
+  "frontend/src/components/ReceiptModal.tsx": "Receipt modal component displaying order details and account credentials with copy functionality, focus trapping, and dark gaming theme styling."
+}
